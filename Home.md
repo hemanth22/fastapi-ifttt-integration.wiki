@@ -19,3 +19,4 @@ INSERT INTO remainder_ifttt (message_date, message) VALUES ('2026-02-09 11:30:00
 
 ## Create a postgresql function
 
+Need to go through: https://gist.github.com/hemanth22/bf6115d7452b012bc0383ba0b44b8fb8
